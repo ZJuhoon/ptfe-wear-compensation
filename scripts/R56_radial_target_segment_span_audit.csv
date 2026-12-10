@@ -1,0 +1,19 @@
+﻿pair,side,n_elem,y_min_mm,y_max_mm,y_span_mm,x_min_mm,x_max_mm,note
+R3_inner,contact,20,-8.45,-3.45,5.0,11.0,11.0,
+R3_inner,target,68,-18.45,-1.45,17.0,11.0,11.0,target x expected 11.000
+R3_inner,coverage,,,,,,,COVERED
+R2_inner,contact,20,-13.45,-8.45,5.0,11.0,11.0,
+R2_inner,target,68,-18.45,-1.45,17.0,11.0,11.0,target x expected 11.000
+R2_inner,coverage,,,,,,,COVERED
+R1_inner,contact,20,-18.45,-13.45,5.0,11.0,11.0,
+R1_inner,target,68,-18.45,-1.45,17.0,11.0,11.0,target x expected 11.000
+R1_inner,coverage,,,,,,,COVERED
+R3_outer,contact,20,-8.45,-3.45,5.0,16.0,16.0,
+R3_outer,target,68,-18.45,-1.45,17.0,16.0,16.0,target x expected 16.000
+R3_outer,coverage,,,,,,,COVERED
+R2_outer,contact,20,-13.45,-8.45,5.0,16.0,16.0,
+R2_outer,target,68,-18.45,-1.45,17.0,16.0,16.0,target x expected 16.000
+R2_outer,coverage,,,,,,,COVERED
+R1_outer,contact,20,-18.45,-13.45,5.0,16.0,16.0,
+R1_outer,target,68,-18.45,-1.45,17.0,16.0,16.0,target x expected 16.000
+R1_outer,coverage,,,,,,,COVERED

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="white"/>
+<text x="76" y="24" font-size="15" font-weight="bold">W1 lip wear depth vs cycles (baseline pressure, v1 frozen-field)</text>
+<text x="76" y="40" font-size="11" fill="#888">ASSUMED conditional study - NOT a real-life life prediction</text>
+<line x1="76" y1="360.0" x2="696" y2="360.0" stroke="#eee"/>
+<text x="70" y="363.0" font-size="10" text-anchor="end">0</text>
+<line x1="76" y1="281.5" x2="696" y2="281.5" stroke="#eee"/>
+<text x="70" y="284.5" font-size="10" text-anchor="end">0.5143</text>
+<line x1="76" y1="203.0" x2="696" y2="203.0" stroke="#eee"/>
+<text x="70" y="206.0" font-size="10" text-anchor="end">1.029</text>
+<line x1="76" y1="124.5" x2="696" y2="124.5" stroke="#eee"/>
+<text x="70" y="127.5" font-size="10" text-anchor="end">1.543</text>
+<line x1="76" y1="46.0" x2="696" y2="46.0" stroke="#eee"/>
+<text x="70" y="49.0" font-size="10" text-anchor="end">2.057</text>
+<text x="76.0" y="378" font-size="10" text-anchor="middle">0</text>
+<text x="282.7" y="378" font-size="10" text-anchor="middle">5000</text>
+<text x="489.3" y="378" font-size="10" text-anchor="middle">10000</text>
+<text x="696.0" y="378" font-size="10" text-anchor="middle">15000</text>
+<text x="360" y="402" font-size="12">cycles (rev)</text>
+<text x="16" y="210" font-size="12" transform="rotate(-90 16 210)">wear depth (mm)</text>
+<polyline points="76.0,360.0 282.7,360.0 489.3,359.9 696.0,359.9" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="76.0" cy="360.0" r="3" fill="#1f6fb2"/>
+<circle cx="282.7" cy="360.0" r="3" fill="#1f6fb2"/>
+<circle cx="489.3" cy="359.9" r="3" fill="#1f6fb2"/>
+<circle cx="696.0" cy="359.9" r="3" fill="#1f6fb2"/>
+<text x="546" y="60" font-size="11" fill="#1f6fb2">FILL dh_max</text>
+<polyline points="76.0,360.0 282.7,266.5 489.3,173.1 696.0,79.6" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="76.0" cy="360.0" r="3" fill="#c0392b"/>
+<circle cx="282.7" cy="266.5" r="3" fill="#c0392b"/>
+<circle cx="489.3" cy="173.1" r="3" fill="#c0392b"/>
+<circle cx="696.0" cy="79.6" r="3" fill="#c0392b"/>
+<text x="546" y="76" font-size="11" fill="#c0392b">VIRG dh_max (lit. center, sensitivity)</text>
+<polyline points="76.0,360.0 282.7,360.0 489.3,360.0 696.0,360.0" fill="none" stroke="#7fb3d9" stroke-width="2"/>
+<circle cx="76.0" cy="360.0" r="3" fill="#7fb3d9"/>
+<circle cx="282.7" cy="360.0" r="3" fill="#7fb3d9"/>
+<circle cx="489.3" cy="360.0" r="3" fill="#7fb3d9"/>
+<circle cx="696.0" cy="360.0" r="3" fill="#7fb3d9"/>
+<text x="546" y="92" font-size="11" fill="#7fb3d9">FILL dh_mean</text>
+<polyline points="76.0,360.0 282.7,321.9 489.3,283.8 696.0,245.6" fill="none" stroke="#e08b82" stroke-width="2"/>
+<circle cx="76.0" cy="360.0" r="3" fill="#e08b82"/>
+<circle cx="282.7" cy="321.9" r="3" fill="#e08b82"/>
+<circle cx="489.3" cy="283.8" r="3" fill="#e08b82"/>
+<circle cx="696.0" cy="245.6" r="3" fill="#e08b82"/>
+<text x="546" y="108" font-size="11" fill="#e08b82">VIRG dh_mean</text>
+</svg>

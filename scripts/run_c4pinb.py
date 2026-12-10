@@ -1,0 +1,11 @@
+# -*- coding: utf-8 -*-
+import os, subprocess, time, sys, io
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+ANSYS = r"D:\Program Files\ANSYS Inc25\v252\ANSYS\bin\winx64\ANSYS252.exe"
+WORK = r"E:\r56_work\r56_c4pinb"
+t0 = time.time()
+p = subprocess.run([ANSYS, "-b", "-i", os.path.join(WORK, "c4pinb_d080.inp"),
+  "-o", os.path.join(WORK, "c4pinb_d080.out"), "-j", "c4pinb_d080", "-dir", WORK, "-np", "1"],
+  cwd=WORK, capture_output=True, text=True, timeout=300)
+print("rc=", p.returncode, "sec=", round(time.time() - t0, 1))
+print((p.stderr or "")[-300:])

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="560" viewBox="0 0 720 560">
+<rect width="720" height="560" fill="white"/>
+<text x="76" y="24" font-size="15" font-weight="bold">Wear amount vs cumulative revolutions (FILL, feedback loop)</text>
+<text x="76" y="40" font-size="11" fill="#888">ASSUMED conditional study - NOT a real-life life prediction</text>
+<line x1="76" y1="245.0" x2="690" y2="245.0" stroke="#eee"/>
+<text x="70" y="248.0" font-size="10" text-anchor="end">0</text>
+<line x1="76" y1="202.5" x2="690" y2="202.5" stroke="#eee"/>
+<text x="70" y="205.5" font-size="10" text-anchor="end">0.15</text>
+<line x1="76" y1="160.0" x2="690" y2="160.0" stroke="#eee"/>
+<text x="70" y="163.0" font-size="10" text-anchor="end">0.3</text>
+<line x1="76" y1="117.5" x2="690" y2="117.5" stroke="#eee"/>
+<text x="70" y="120.5" font-size="10" text-anchor="end">0.45</text>
+<line x1="76" y1="75.0" x2="690" y2="75.0" stroke="#eee"/>
+<text x="70" y="78.0" font-size="10" text-anchor="end">0.6</text>
+<text x="76" y="263" font-size="10" text-anchor="middle">0</text>
+<text x="280" y="263" font-size="10" text-anchor="middle">5000</text>
+<text x="485" y="263" font-size="10" text-anchor="middle">10000</text>
+<text x="690" y="263" font-size="10" text-anchor="middle">15000</text>
+<polyline points="76.0,245.0 280.7,194.0 485.3,141.0 690.0,88.3" fill="none" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="76.0" cy="245.0" r="2.6" fill="#1f6fb2"/>
+<circle cx="280.7" cy="194.0" r="2.6" fill="#1f6fb2"/>
+<circle cx="485.3" cy="141.0" r="2.6" fill="#1f6fb2"/>
+<circle cx="690.0" cy="88.3" r="2.6" fill="#1f6fb2"/>
+<polyline points="76.0,245.0 280.7,222.9 485.3,201.9 690.0,179.3" fill="none" stroke="#27ae60" stroke-width="2"/>
+<circle cx="76.0" cy="245.0" r="2.6" fill="#27ae60"/>
+<circle cx="280.7" cy="222.9" r="2.6" fill="#27ae60"/>
+<circle cx="485.3" cy="201.9" r="2.6" fill="#27ae60"/>
+<circle cx="690.0" cy="179.3" r="2.6" fill="#27ae60"/>
+<text x="16" y="150" font-size="12" transform="rotate(-90 16 150)">wear depth dh (um)</text>
+<line x1="76" y1="490.0" x2="690" y2="490.0" stroke="#eee"/>
+<text x="70" y="493.0" font-size="10" text-anchor="end">0</text>
+<line x1="76" y1="447.5" x2="690" y2="447.5" stroke="#eee"/>
+<text x="70" y="450.5" font-size="10" text-anchor="end">0.01</text>
+<line x1="76" y1="405.0" x2="690" y2="405.0" stroke="#eee"/>
+<text x="70" y="408.0" font-size="10" text-anchor="end">0.02</text>
+<line x1="76" y1="362.5" x2="690" y2="362.5" stroke="#eee"/>
+<text x="70" y="365.5" font-size="10" text-anchor="end">0.03</text>
+<line x1="76" y1="320.0" x2="690" y2="320.0" stroke="#eee"/>
+<text x="70" y="323.0" font-size="10" text-anchor="end">0.04</text>
+<text x="76" y="508" font-size="10" text-anchor="middle">0</text>
+<text x="280" y="508" font-size="10" text-anchor="middle">5000</text>
+<text x="485" y="508" font-size="10" text-anchor="middle">10000</text>
+<text x="690" y="508" font-size="10" text-anchor="middle">15000</text>
+<polyline points="76.0,490.0 280.7,440.3 485.3,384.9 690.0,329.6" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="76.0" cy="490.0" r="2.6" fill="#c0392b"/>
+<circle cx="280.7" cy="440.3" r="2.6" fill="#c0392b"/>
+<circle cx="485.3" cy="384.9" r="2.6" fill="#c0392b"/>
+<circle cx="690.0" cy="329.6" r="2.6" fill="#c0392b"/>
+<text x="16" y="395" font-size="12" transform="rotate(-90 16 395)">cumulative volume V_pA (mm3)</text>
+<text x="360" y="542" font-size="12">cumulative revolutions</text>
+</svg>
