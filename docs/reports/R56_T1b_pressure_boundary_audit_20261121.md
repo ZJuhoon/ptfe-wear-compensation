@@ -1,4 +1,4 @@
-﻿# R56 T1b 压力加载与支承边界审计报告（2026-11-21）
+# R56 T1b 压力加载与支承边界审计报告（2026-11-21）
 
 ## 0. 范围与性质
 - 对象：F1 单环—主轴—压盖轴对称诊断副本 `f1press_ls.inp`（工作目录 `E:\r56_work\r56_f1press\`，归档 `03_ANSYS工程\R56_baseline\audit\f1_pressure_sensitivity\`）。

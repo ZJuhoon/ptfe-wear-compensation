@@ -1,4 +1,4 @@
-﻿case,tag,disp_mm,shaft_radial_RFX_N,gland_axial_FY_N,rear_seat_axial_FY_N,axial_residual_N,n_closed,pmax_MPa,FN_pA_N,note
+case,tag,disp_mm,shaft_radial_RFX_N,gland_axial_FY_N,rear_seat_axial_FY_N,axial_residual_N,n_closed,pmax_MPa,FN_pA_N,note
 base,v4_d120_i020_fill_swap_e0.25_base,-0.12,253.11,-1476.0,1476.0,0.0,15,4.3177,279.65,axial: gland + rear seat closure; radial: shaft UX reaction balances W1 contact resultant
 5000_worn,v4_d120_i020_fill_swap_e0.25_fb_w5000,-0.12,249.69,-1475.2,1475.2,0.0,16,4.4626,311.69,axial: gland + rear seat closure; radial: shaft UX reaction balances W1 contact resultant
 10000_worn,v4_d120_i020_fill_swap_e0.25_fb_w10000,-0.12,248.43,-1474.8,1474.8,0.0,16,4.4433,311.53,axial: gland + rear seat closure; radial: shaft UX reaction balances W1 contact resultant

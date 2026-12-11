@@ -1,4 +1,4 @@
-﻿pair_id,label,side,role,element,type,real,mat,node_I,x_I,y_I,node_J,x_J,y_J,node_order,expected_order,order_match,right_normal_x,right_normal_y,target_side
+pair_id,label,side,role,element,type,real,mat,node_I,x_I,y_I,node_J,x_J,y_J,node_order,expected_order,order_match,right_normal_x,right_normal_y,target_side
 4,R3_inner_shaft,radial_inner,CONTACT,1911,8,4,1,22,11.0,-3.45,40,11.0,-3.7,highY->lowY,highY->lowY,YES,-1.0,-0.0,-X shaft
 4,R3_inner_shaft,radial_inner,CONTACT,1912,8,4,1,40,11.0,-3.7,38,11.0,-3.95,highY->lowY,highY->lowY,YES,-1.0,-0.0,-X shaft
 4,R3_inner_shaft,radial_inner,CONTACT,1913,8,4,1,38,11.0,-3.95,36,11.0,-4.2,highY->lowY,highY->lowY,YES,-1.0,-0.0,-X shaft

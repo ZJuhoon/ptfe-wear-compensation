@@ -1,4 +1,4 @@
-﻿# R56 T2b Archard 磨损单位校验表（2026-11-21）
+# R56 T2b Archard 磨损单位校验表（2026-11-21）
 
 ## 1. 官方依据
 - ANSYS 2025 R2 材料参考 4.22 Contact Surface Wear：`TB,WEAR,<mat>,,,ARCD`，C1=K 磨损系数，C2=H 硬度，C3=m 压力指数，C4=n 速度指数，C5 计算控制，C6–C8 方向余弦。

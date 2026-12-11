@@ -1,4 +1,4 @@
-﻿elem,real,ttype,isolid,node_i,node_j,xi,yi,xj,yj,solid_cx,solid_cy,interior_check,cross
+elem,real,ttype,isolid,node_i,node_j,xi,yi,xj,yj,solid_cx,solid_cy,interior_check,cross
 1931,4,9,1599,5168,5172,11.0,-18.45,11.0,-18.2,10.9,-18.325,shaft_interior_ok,0.025
 1932,4,9,1600,5172,5174,11.0,-18.2,11.0,-17.95,10.9,-18.075,shaft_interior_ok,0.025
 1933,4,9,1601,5174,5176,11.0,-17.95,11.0,-17.7,10.9,-17.825,shaft_interior_ok,0.025

@@ -1,4 +1,4 @@
-﻿tag,n_all,band_all,width_all,pmax_all,pmean_all,FN_pA_all,FN_cnfx_all,n_lip,band_lip,width_lip,pmax_lip,pmean_lip,FN_pA_lip,n_corner,FN_pA_corner
+tag,n_all,band_all,width_all,pmax_all,pmean_all,FN_pA_all,FN_cnfx_all,n_lip,band_lip,width_lip,pmax_lip,pmean_lip,FN_pA_lip,n_corner,FN_pA_corner
 v4_d120_i020_fill_swap_e0.25_base,15,-5.075..-1.575,3.5,4.3177,1.9817,279.65,359.96,7,-5.075..-3.575,1.5,4.3177,2.0241,238.99,8,40.66
 v4_d120_i020_fill_swap_e0.25_w10000,16,-5.325..-1.575,3.75,4.4345,2.1219,311.65,360.9,8,-5.325..-3.575,1.75,4.4345,2.1714,268.89,8,42.75
 v4_d120_i020_fill_swap_e0.25_w15000,16,-5.325..-1.575,3.75,4.4353,2.1194,311.28,361.71,8,-5.325..-3.575,1.75,4.4353,2.1633,267.89,8,43.39

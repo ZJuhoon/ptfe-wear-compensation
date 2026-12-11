@@ -1,4 +1,4 @@
-﻿elem,real,ctype,isolid,node_i,node_j,node_m,xi,yi,xj,yj,solid_cx,solid_cy,edge_side,out_nx,out_ny,exp_nx,normal_match,interior_check,cross
+elem,real,ctype,isolid,node_i,node_j,node_m,xi,yi,xj,yj,solid_cx,solid_cy,edge_side,out_nx,out_ny,exp_nx,normal_match,interior_check,cross
 1911,4,8,381,22,40,41,11.0,-3.45,11.0,-3.7,11.0858,-3.6221,right,-1.0,-0.0,-1,YES,inner_ok,0.02145
 1912,4,8,382,40,38,39,11.0,-3.7,11.0,-3.95,11.0904,-3.849,right,-1.0,-0.0,-1,YES,inner_ok,0.02261
 1913,4,8,383,38,36,37,11.0,-3.95,11.0,-4.2,11.1075,-4.0826,right,-1.0,-0.0,-1,YES,inner_ok,0.02687

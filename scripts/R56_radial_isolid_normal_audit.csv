@@ -1,4 +1,4 @@
-﻿pair_real,label,role,type,real,contact_mat,elem,node_I,node_J,node_K,xI,yI,xJ,yJ,isolid,isolid_mat,edge_band,ownership_check,geom_right_nx,geom_right_ny,expected_nx,normal_order_match,stat,iseg,pres,carea,cnfx,cnfy
+pair_real,label,role,type,real,contact_mat,elem,node_I,node_J,node_K,xI,yI,xJ,yJ,isolid,isolid_mat,edge_band,ownership_check,geom_right_nx,geom_right_ny,expected_nx,normal_order_match,stat,iseg,pres,carea,cnfx,cnfy
 4,R3_inner_shaft,CONTACT,8,4,1,1911,22,40,41,11.0,-3.45,11.0,-3.7,381,2,R3,PTFE_RING,-1.0,-0.0,-1.0,YES,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31
 4,R3_inner_shaft,CONTACT,8,4,1,1912,40,38,39,11.0,-3.7,11.0,-3.95,382,2,R3,PTFE_RING,-1.0,-0.0,-1.0,YES,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31
 4,R3_inner_shaft,CONTACT,8,4,1,1913,38,36,37,11.0,-3.95,11.0,-4.2,383,2,R3,PTFE_RING,-1.0,-0.0,-1.0,YES,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31,7.888609e-31

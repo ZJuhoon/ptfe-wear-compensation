@@ -1,4 +1,4 @@
-﻿case,pair,side,ring_node,target_node,y_mm,ring_ux_mm,target_ux_mm,g_geom_mm,note
+case,pair,side,ring_node,target_node,y_mm,ring_ux_mm,target_ux_mm,g_geom_mm,note
 D080,R1_inner_shaft,inner,2975,5168,-18.45,0.0060476,0.0,0.0060476,"g>0 open, g<0 interference; geometric radial gap, NOT MAPDL CONT:GAP"
 D080,R1_inner_shaft,inner,2976,5190,-15.95,0.0047109,0.0,0.0047109,"g>0 open, g<0 interference; geometric radial gap, NOT MAPDL CONT:GAP"
 D080,R1_inner_shaft,inner,2978,5172,-18.2,0.005896,0.0,0.005896,"g>0 open, g<0 interference; geometric radial gap, NOT MAPDL CONT:GAP"

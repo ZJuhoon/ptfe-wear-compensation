@@ -1,4 +1,4 @@
-﻿material,k_s,rev,slip_m,pmax0_MPa,pmean0_MPa,FN0_N,band_z,dh_max_mm,dh_mean_mm,V_sum_mm3,V_FN_mm3
+material,k_s,rev,slip_m,pmax0_MPa,pmean0_MPa,FN0_N,band_z,dh_max_mm,dh_mean_mm,V_sum_mm3,V_FN_mm3
 FILL,1.21e-07,0,0.0,4.3177,1.9817,359.96,"[-5.075,-1.575]",0.0,0.0,0.0,0.0
 FILL,1.21e-07,5000,345.575,4.3177,1.9817,359.96,"[-5.075,-1.575]",0.000181,7.8e-05,0.01169,0.01505
 FILL,1.21e-07,10000,691.15,4.3177,1.9817,359.96,"[-5.075,-1.575]",0.000361,0.000156,0.02339,0.0301

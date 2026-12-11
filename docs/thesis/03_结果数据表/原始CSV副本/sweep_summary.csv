@@ -1,4 +1,4 @@
-﻿disp_mm,interf_um,mat,tag,rc,W1_n,W1_closed,W1_pmax,W1_pmean,W2_n,W2_closed,W2_pmax,W2_pmean,W3_n,W3_closed,W3_pmax,W3_pmean,gland_FY,rear_FY,balance_diff
+disp_mm,interf_um,mat,tag,rc,W1_n,W1_closed,W1_pmax,W1_pmean,W2_n,W2_closed,W2_pmax,W2_pmean,W3_n,W3_closed,W3_pmax,W3_pmean,gland_FY,rear_FY,balance_diff
 -0.12,0.0,FILL,v2_d120_i000_fill,0,21,0,0.0,0.0,20,0,0.0,0.0,23,9,18.935,10.022,-1432.7,1432.7,0.0
 -0.12,5.0,FILL,v2_d120_i005_fill,0,15,5,2.5061,1.3445,20,0,0.0,0.0,23,9,17.295,9.821,-1449.1,1449.1,0.0
 -0.12,10.0,FILL,v2_d120_i010_fill,0,15,5,2.5061,1.3445,20,0,0.0,0.0,23,9,17.295,9.821,-1449.1,1449.1,0.0

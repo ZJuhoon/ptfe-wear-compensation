@@ -1,4 +1,4 @@
-﻿case,kind,tag,dh_max_um,dh_mean_um,n_closed,band_z,band_width,pmax,FN_pA,band_gap_min_um,band_gap_med_um,flank_gap_max_um,flank_z
+case,kind,tag,dh_max_um,dh_mean_um,n_closed,band_z,band_width,pmax,FN_pA,band_gap_min_um,band_gap_med_um,flank_gap_max_um,flank_z
 base,uncomp,v4_d120_i020_fill_swap_e0.25_base,0.0,0.0,15,-5.075..-1.575,3.5,4.3177,279.65,-2.065,-0.689,16.42,-8.450..-5.200
 5000_worn,uncomp,v4_d120_i020_fill_swap_e0.25_fb_w5000,0.18,0.078,16,-5.325..-1.575,3.75,4.4626,311.69,-2.544,-0.833,16.309,-8.450..-5.403
 10000_worn,uncomp,v4_d120_i020_fill_swap_e0.25_fb_w10000,0.367,0.152,16,-5.325..-1.575,3.75,4.4433,311.53,-2.646,-0.937,16.258,-8.450..-5.429

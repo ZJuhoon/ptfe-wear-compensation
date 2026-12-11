@@ -1,4 +1,4 @@
-﻿tag,disp_mm,interf_um,mat,role,esize,suffix,n_closed,pmax,pmeanA,area,FN_pA,FN_cnfx,band_z,shaft_FX,gland_FY,rear_FY,balance
+tag,disp_mm,interf_um,mat,role,esize,suffix,n_closed,pmax,pmeanA,area,FN_pA,FN_cnfx,band_z,shaft_FX,gland_FY,rear_FY,balance
 v4_d120_i020_fill_swap_e0.25_base,-0.12,20,fill,swap,0.25,base,15,4.3177,1.9817,141.111,279.65,359.96,-5.075..-1.575,253.11,-1476.0,1476.0,0.0
 v4_d120_i020_fill_swap_e0.2_base_e020,-0.12,20,fill,swap,0.2,base_e020,19,5.1865,2.2469,135.926,305.41,394.69,-5.150..-1.550,262.48,-1502.3,1502.3,0.0
 v4_d120_i020_fill_swap_e0.15_base_now2_e015,-0.12,20,fill,swap,0.15,base_now2_e015,12,4.476,2.0809,120.096,249.91,260.25,-5.099..-3.461,260.1,-1524.5,1524.5,0.0

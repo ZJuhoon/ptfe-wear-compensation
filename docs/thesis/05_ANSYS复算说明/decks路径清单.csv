@@ -1,4 +1,4 @@
-﻿工况,job stem,文件类型,文件名,完整路径,大小(字节),状态
+工况,job stem,文件类型,文件名,完整路径,大小(字节),状态
 基准 0 转,asm_v4_d120_i020_fill_swap_e0.25_base,inp,assumed_v4_d120_i020_fill_swap_e0.25_base.inp,E:\R56_PTFE_WEAR_ANALYSIS\05_磨损仿真\assumed_study\v4_final\decks\assumed_v4_d120_i020_fill_swap_e0.25_base.inp,4635,已归档
 基准 0 转,asm_v4_d120_i020_fill_swap_e0.25_base,out,assumed_v4_d120_i020_fill_swap_e0.25_base.out,E:\R56_PTFE_WEAR_ANALYSIS\05_磨损仿真\assumed_study\v4_final\decks\assumed_v4_d120_i020_fill_swap_e0.25_base.out,169294,已归档
 基准 0 转,asm_v4_d120_i020_fill_swap_e0.25_base,err,asm_v4_d120_i020_fill_swap_e0.25_base.err,E:\R56_PTFE_WEAR_ANALYSIS\05_磨损仿真\assumed_study\v4_final\decks\asm_v4_d120_i020_fill_swap_e0.25_base.err,66452,已归档

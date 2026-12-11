@@ -1,4 +1,4 @@
-﻿case,eid,z_mm,pressure_MPa,stat,area_mm2,FN_pA_N,group
+case,eid,z_mm,pressure_MPa,stat,area_mm2,FN_pA_N,group
 base,734,-5.075,0.3028,2,14.399,4.3604,lip
 base,735,-4.825,0.8359,3,17.279,14.4437,lip
 base,736,-4.575,1.2978,3,17.279,22.4247,lip

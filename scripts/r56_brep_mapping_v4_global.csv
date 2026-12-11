@@ -1,4 +1,4 @@
-﻿brep,product,npts,dTx,dTy,dTz,rot_flag,rmin,rmax,zmin,zmax
+brep,product,npts,dTx,dTy,dTz,rot_flag,rmin,rmax,zmin,zmax
 5721,R56_R55_R54_R53_G24_CTX_R00_024_A22-09_rear_1,16,0.0,0.0,-22.0,0,33.284,44.73,-14.5,-9.5
 5825,R56_R55_R54_R53_G24_CTX_R00_091_R00_KEEP_WASHER_0_0,8,0.9584,2.4584,-22.0,0,41.366,43.91,-12.1,-11.6
 5921,R56_R55_R54_R53_G24_CTX_R00_097_R00_DISC_0_0,8,0.9584,2.4584,0.0,0,30.956,43.107,27.5,28.5

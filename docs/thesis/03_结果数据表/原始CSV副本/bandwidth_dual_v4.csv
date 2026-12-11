@@ -1,4 +1,4 @@
-﻿case,tag,n_all,span_all,width_all_mm,pmax_all_MPa,FN_pA_all_N,n_lip,span_lip,width_lip_mm,pmax_lip_MPa,pmean_lip_MPa,FN_pA_lip_N,n_corner,pmax_corner_MPa,FN_pA_corner_N,definition
+case,tag,n_all,span_all,width_all_mm,pmax_all_MPa,FN_pA_all_N,n_lip,span_lip,width_lip_mm,pmax_lip_MPa,pmean_lip_MPa,FN_pA_lip_N,n_corner,pmax_corner_MPa,FN_pA_corner_N,definition
 base,v4_d120_i020_fill_swap_e0.25_base,15,-5.075..-1.575,3.5,4.3177,279.65,7,-5.075..-3.575,1.5,4.3177,2.0241,238.99,8,1.7647,40.66,lip = primary sealing leg z<=-3.45; full span adds low-pressure front-V corner units
 5000_worn,v4_d120_i020_fill_swap_e0.25_fb_w5000,16,-5.325..-1.575,3.75,4.4626,311.69,8,-5.325..-3.575,1.75,4.4626,2.1807,270.04,8,1.8078,41.65,lip = primary sealing leg z<=-3.45; full span adds low-pressure front-V corner units
 10000_worn,v4_d120_i020_fill_swap_e0.25_fb_w10000,16,-5.325..-1.575,3.75,4.4433,311.53,8,-5.325..-3.575,1.75,4.4433,2.1692,268.62,8,1.8625,42.91,lip = primary sealing leg z<=-3.45; full span adds low-pressure front-V corner units

@@ -1,4 +1,4 @@
-﻿real,label,elem,type,midside_node,midside_x,midside_y,cross_IJK,note
+real,label,elem,type,midside_node,midside_x,midside_y,cross_IJK,note
 4,R3_inner,1911,8,41,11.0,-3.575,0.0,MIDSIDE_ON_EDGE_N/A
 4,R3_inner,1912,8,39,11.0,-3.825,0.0,MIDSIDE_ON_EDGE_N/A
 4,R3_inner,1913,8,37,11.0,-4.075,0.0,MIDSIDE_ON_EDGE_N/A

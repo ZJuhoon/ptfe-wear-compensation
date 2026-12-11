@@ -1,4 +1,4 @@
-﻿material,E_MPa,nu,mu,k_s,k_source,condition,comparability
+material,E_MPa,nu,mu,k_s,k_source,condition,comparability
 FILL carbon/graphite-filled PTFE,500,0.42,0.085,1.21e-7 mm3/(N*m),"PCI-part TDS conversion, NOT calibrated on this rig","ASSUMED: 2Cr13 counterface, lubricated rotary seal, line-elastic PTFE",primary study material; feedback-loop results reported
 VIRG virgin PTFE,420,0.4,0.08,1.0e-4 / 5.0e-4 / 7.4e-4 mm3/(N*m) low/center/high,dry-friction literature; counterface/lubrication/speed/temperature do NOT match this rig,"analytical sensitivity interval only; no geometry retreat, no compensation force derived",NOT comparable for direct lifetime ranking with FILL
 reference context only,,,,"~1.5e-3 mm3/(N*m) dry pin-on-disk vs 304 stainless (ASTM G99, Ra0.4)","public supplier tribology note; dry, pin-on-disk, different contact/geometry","upper-context datum, excluded from design values",non-comparable; do not extrapolate to this seal

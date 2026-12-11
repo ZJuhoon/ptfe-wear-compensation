@@ -1,4 +1,4 @@
-﻿tag,bc,esize,converged,errors,warnings,n_nodes,n_elem,n_closed,pmax,area,FN_pA,FN_cnfx,band_z,RFX,shaft_FY,gland_FY,rear_FY,axial_res,w1_closed,w2_closed,w3_closed,min_pivot,ring_disp
+tag,bc,esize,converged,errors,warnings,n_nodes,n_elem,n_closed,pmax,area,FN_pA,FN_cnfx,band_z,RFX,shaft_FY,gland_FY,rear_FY,axial_res,w1_closed,w2_closed,w3_closed,min_pivot,ring_disp
 m12_edge_e0.25,edge,0.25,yes,0,328,0,0,17,10.255,287.971,1701.32,1747.87,-7.575..-3.575,-483.39,143.61,-2485.8,2342.2,-143.6,,,,26195.7756@node894 UY,-0.55514E-02   0.24587E-01  -0.59124E-01   0.89812E-04
 m12_pin_e0.25,pin,0.25,yes,0,328,0,0,17,10.255,287.971,1701.32,1747.87,-7.575..-3.575,-483.39,143.61,-2485.8,2342.2,-143.6,,,,20990.3774@node293 UX,-0.55514E-02   0.24587E-01  -0.59124E-01   0.89812E-04
 m12_v4free_e0.25,v4free,0.25,yes,0,360,0,0,15,4.3177,141.111,279.65,359.96,-5.075..-1.575,253.11,0.0,-1476.0,1476.0,0.0,,,,-3.259629011E-08@node1728 UY,0.34105E-02   0.38330E-01  -0.61166E-01   0.00000E+00
